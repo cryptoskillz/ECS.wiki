@@ -6,4 +6,4 @@ This code was created for [cryptoskillz](http://cryptoskillz.com) to learn how t
 As we learn (and we will be learning for some time we promise you) and as Bitcoin changes in the coming weeks, months and years we have committed to keeping this software and it's documentation up to date as one of the most frustrating things we found (and this happens in all software but even worse in Bitcoin because of the pace it evolves) was we were following guides and documentation that where just no longer relevant and no one took the time to say "REFACTORED DO NOT USE". 
 
 
-Install [Server](https://github.com/cryptoskillz/ECS/wiki/Server)
+How to install [Server](https://github.com/cryptoskillz/ECS/wiki/Server)
