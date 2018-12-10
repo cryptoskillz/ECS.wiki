@@ -2,7 +2,7 @@
 
 The server components have been designed as a REST api that handles all the interaction between Bitcoin Core and the there parts of the code base namely CDN, WWW & ADMIN.
 
-Installation
+## Installation
 
 Download [Bitcoin Core](https://bitcoin.org/en/bitcoin-core/)
 
